@@ -1,0 +1,29 @@
+{
+ "name": "smoke",
+ "model": "yolo26n.pt",
+ "schedule": "linear",
+ "decay": 0.2,
+ "lpft": 0,
+ "args": {
+  "data": "data/coco8/data.yaml",
+  "epochs": 3,
+  "imgsz": 320,
+  "workers": 2,
+  "device": "cpu",
+  "plots": true
+ },
+ "data_sha256": "ba504d73be2958bfbf5f5bf78b0910b3b1a2465ce5b3b91d99ccdf4a7c5b926c",
+ "data_splits_sha256": {
+  "train": "962d051e62abf1c6315d8e6e545dea8fdfe5610d280da133639619a31de37bdb",
+  "val": "88b1c690fad6e8251abeb19c50614599b80f6b7b850c7b359b24ac810fc9689a"
+ },
+ "env": {
+  "python": "3.12.5",
+  "torch": "2.15.0+cpu",
+  "ultralytics": "8.4.226",
+  "device": "cpu",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "git": "e077e8a-dirty"
+ },
+ "minutes": 0.32
+}

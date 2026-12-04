@@ -1,0 +1,33 @@
+{
+ "name": "base_s0",
+ "model": "yolo26n.pt",
+ "schedule": "linear",
+ "decay": 0.2,
+ "lpft": 0,
+ "args": {
+  "data": "data/construction-ppe/data.yaml",
+  "epochs": 10,
+  "imgsz": 320,
+  "batch": 16,
+  "workers": 4,
+  "optimizer": "AdamW",
+  "lr0": 0.002,
+  "seed": 0,
+  "device": "cpu",
+  "plots": true
+ },
+ "data_sha256": "1fce08c2315a1975ddb6bf90d0490ee489363d00634ec934fb43df5727074879",
+ "data_splits_sha256": {
+  "train": "e3982ec26680a1e4a942a669771fb42c120330ce98071100be46c306541435ca",
+  "val": "a3d4ce759134effaf4a9833228f2fac822b68a2a03e1be19e806c27aed113a5b"
+ },
+ "env": {
+  "python": "3.12.5",
+  "torch": "2.15.0+cpu",
+  "ultralytics": "8.4.226",
+  "device": "cpu",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "git": "e077e8a-dirty"
+ },
+ "minutes": 24.38
+}

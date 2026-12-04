@@ -1,0 +1,28 @@
+{
+ "run": "wsd_s0",
+ "weights": "runs\\wsd_s0\\weights\\best.pt",
+ "split": "test",
+ "imgsz": 320,
+ "env": {
+  "python": "3.12.5",
+  "torch": "2.15.0+cpu",
+  "ultralytics": "8.4.226",
+  "device": "cpu",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "git": "e077e8a-dirty"
+ },
+ "inputs": {
+  "weights_sha256": "7f73cdbfc9b2b0796df745071a1e82c3d6eb0c0a639dd7df94b3803b4bf65a3b",
+  "data_split_sha256": "ab9eb4c13a2a56b8a72ffddae999b965bdab1a51c3bf22f6d1dbf639d167d477",
+  "threshold": 0.1101,
+  "imgsz_override": null,
+  "device": "cpu",
+  "preview": false
+ },
+ "threshold": 0.1101,
+ "map50_95": 0.3273769148060211,
+ "map50": 0.5355837435464914,
+ "precision": 0.5297322115349878,
+ "recall": 0.5595215295128421,
+ "n_classes_seen": 12
+}
